@@ -1,0 +1,3 @@
+PASS CRT and complete means 1710
+PASS local positivity on odd inputs and exact tail energies over 2310 residues
+PASS flip expansion through 4999

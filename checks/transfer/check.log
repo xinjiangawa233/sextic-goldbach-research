@@ -1,0 +1,3 @@
+PASS multiplicativity, positive defect, inversion: 10400 integers
+PASS ordered prime-endpoint contribution: 1285 even rows
+PASS 10 exact quadratic minimizers

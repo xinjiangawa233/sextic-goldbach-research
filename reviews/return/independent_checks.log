@@ -1,0 +1,10 @@
+local p= 2 rho= [2, 0] g= [Fraction(-1, 1), Fraction(1, 1)]
+local p= 3 rho= [1, 0, 2] g= [Fraction(0, 1), Fraction(1, 2), Fraction(-1, 2)]
+local p= 7 rho= [1, 0, 6, 0, 0, 0, 0] g= [Fraction(0, 1), Fraction(1, 6), Fraction(-5, 6), Fraction(1, 6), Fraction(1, 6), Fraction(1, 6), Fraction(1, 6)]
+PASS local factors / exact zero means 8275
+PASS signed partial-period bound 5856
+PASS Ramanujan gcd majorant 5995
+PASS divisor-weight congruence upper bound 2520
+PASS cross-product orthogonality 120
+PASS even moments with singleton deletion (orders 2,4,6)
+PASS parameter and moment exponents

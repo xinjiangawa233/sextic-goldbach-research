@@ -1,0 +1,8 @@
+PASS exponent ledger A= 1 J exponent= 4608
+PASS exponent ledger A= 3/2 J exponent= 4864
+PASS exponent ledger A= 2 J exponent= 5120
+PASS exponent ledger A= 10 J exponent= 9216
+PASS exponent ledger A= 100 J exponent= 55296
+PASS squarefree gcd partitions: 18117
+PASS conditional divisor weight identities: 1104
+PASS sextic divisibility equivalences: 61200

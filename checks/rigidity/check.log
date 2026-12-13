@@ -1,0 +1,4 @@
+PASS conditional complete period identities 4256
+PASS flip expansion, linear sign, binomial majorant
+PASS Euler correction factor
+PASS N27 derivative at knots, kernel mass > 8/7
