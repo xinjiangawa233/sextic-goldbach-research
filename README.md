@@ -36,3 +36,7 @@ The manuscripts and internal reviews were produced in an AI-assisted research wo
 The proofs, if correct, concern intermediate results only. They do not exclude all isolated anomalies or all multiplicative proxy models. Novelty and precedence relative to the full literature have not been established. The public commit records the availability of this particular research snapshot, not a claim of first discovery. Relevant earlier work is cited in the original notes.
 
 Unreviewed follow-up drafts and unfinished pointwise attack materials are not included in this initial snapshot. No license is assigned by this release.
+
+## 2026-12-14 update
+
+[Positive sieve bounds and least-factor obstructions](notes/positive-sieve/README.md): three reviewed research notes, a scoped adversarial AI review record and two directed-rounding Python certificates. These results establish intermediate sieve bounds and countermodels to specified information relaxations, not a counterexample to Goldbach. Later N156–N158 drafts remain under review.
